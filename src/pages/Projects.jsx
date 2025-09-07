@@ -5,7 +5,7 @@ const projects = [
   {
     title: "Portfolio Website",
     description: "A personal portfolio built using React and Tailwind CSS.",
-    github: "https://github.com/yourusername/portfolio",
+    github: "https://github.com/yenadh/my-portfolio",
   },
   {
     title: "Admin Dashboard with Filament",
